@@ -1,0 +1,20 @@
+{
+  "name": "rdflib_turbo",
+  "package": "rdflib-turbo",
+  "version": "1.0.0",
+  "title": "مكتبة rdflib_turbo — مكتبة rdflib_turbo للغة APL للغة APL",
+  "description": "مكتبة rdflib_turbo للغة APL. كلمات عربية للغة APL تلف حزمة rdflib_turbo.",
+  "entry": "rdflib_turbo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rdflib-turbo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rdflib_turbo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rdflib_turbo"
+}
