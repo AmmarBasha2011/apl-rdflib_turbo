@@ -2,7 +2,7 @@
   "name": "rdflib_turbo",
   "package": "rdflib-turbo",
   "version": "1.0.0",
-  "title": "مكتبة rdflib_turbo — مكتبة rdflib_turbo للغة APL للغة APL",
+  "title": "مكتبة rdflib_turbo للغة APL",
   "description": "مكتبة rdflib_turbo للغة APL. كلمات عربية للغة APL تلف حزمة rdflib_turbo.",
   "entry": "rdflib_turbo_funcs.py",
   "license": "PSF-2.0",
